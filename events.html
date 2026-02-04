@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | Hotel & Resort</title>
+    <style>
+        :root {
+            --primary: #a67c52; 
+            --dark: #3e362e;
+            --cream: #fdf5e6;
+            --white: #ffffff;
+            --accent: #eaddca;
+            --faded: rgba(62, 54, 46, 0.3); 
+        }
+
+        * {
+            margin: 0; padding: 0; box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body { background-color: var(--cream); color: var(--dark); }
+
+        .mobile-container {
+            max-width: 414px; margin: 0 auto;
+            min-height: 100vh; padding-bottom: 40px;
+        }
+
+        header {
+            padding: 15px 10px; background: var(--cream);
+            position: sticky; top: 0; z-index: 1000;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .nav-menu { display: flex; justify-content: space-around; list-style: none; }
+
+        .nav-link {
+            text-decoration: none; font-size: 0.65rem; font-weight: 700;
+            letter-spacing: 1px; text-transform: uppercase;
+            color: var(--faded); padding-bottom: 5px;
+        }
+
+        /* Highlights Events as the Active Tab */
+        .nav-link.active {
+            color: var(--primary); border-bottom: 2px solid var(--primary);
+        }
+
+        .content { padding: 25px 20px; }
+
+        h2 {
+            font-size: 1.4rem; font-weight: 300; text-transform: uppercase;
+            letter-spacing: 4px; margin-bottom: 25px; text-align: center;
+        }
+
+        .label {
+            font-size: 0.7rem; font-weight: 700; color: var(--primary);
+            margin: 20px 0 10px; display: block;
+            letter-spacing: 2px; text-transform: uppercase;
+        }
+
+        /* Image Box Structure */
+        .event-image-box {
+            width: 100%;
+            height: 180px;
+            background: var(--accent);
+            border-radius: 12px;
+            margin: 10px 0;
+            overflow: hidden;
+        }
+
+        .event-image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .event-item {
+            background: var(--white);
+            border: 1px solid var(--accent);
+            border-radius: 8px;
+            padding: 18px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--dark);
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="mobile-container">
+    <header>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="hotel.html" class="nav-link">Home</a></li>
+                <li><a href="bookings.html" class="nav-link">Bookings</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="events.html" class="nav-link active">Events</a></li>
+                <li><a href="contacts.html" class="nav-link">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h2>Events</h2>
+
+        <span class="label">Atmosphere</span>
+        <div class="event-image-box">
+            <img src="ressort.jpg" alt="Resort Events Atmosphere">
+        </div>
+
+        <span class="label">Experience</span>
+        <a href="weekly_events.html" class="event-item">Weekly Events</a>
+        <a href="holidays.html" class="event-item">Holidays</a>
+
+        <div class="event-image-box">
+            <img src="wed.jpg" alt="Weddings at Resort">
+        </div>
+        <a href="weddings.html" class="event-item">Weddings</a>
+
+        <span class="label">Celebrations</span>
+        <a href="anniversary.html" class="event-item">Hotel's Anniversary</a>
+    </div>
+</div>
+
+</body>
+</html>

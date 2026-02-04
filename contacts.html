@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts | Hotel & Resort</title>
+    <style>
+        :root {
+            --primary: #a67c52; 
+            --dark: #3e362e;
+            --cream: #fdf5e6;
+            --white: #ffffff;
+            --accent: #eaddca;
+            --faded: rgba(62, 54, 46, 0.3); 
+        }
+
+        * {
+            margin: 0; padding: 0; box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body { background-color: var(--cream); color: var(--dark); }
+
+        .mobile-container {
+            max-width: 414px; margin: 0 auto;
+            min-height: 100vh; padding-bottom: 40px;
+        }
+
+        header {
+            padding: 15px 10px; background: var(--cream);
+            position: sticky; top: 0; z-index: 1000;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .nav-menu { display: flex; justify-content: space-around; list-style: none; }
+
+        .nav-link {
+            text-decoration: none; font-size: 0.65rem; font-weight: 700;
+            letter-spacing: 1px; text-transform: uppercase;
+            color: var(--faded); padding-bottom: 5px;
+        }
+
+        /* Highlights Contacts as the Active Tab */
+        .nav-link.active {
+            color: var(--primary); border-bottom: 2px solid var(--primary);
+        }
+
+        .content { padding: 25px 20px; }
+
+        h2 {
+            font-size: 1.4rem; font-weight: 300; text-transform: uppercase;
+            letter-spacing: 4px; margin-bottom: 25px; text-align: center;
+        }
+
+        .label {
+            font-size: 0.7rem; font-weight: 700; color: var(--primary);
+            margin: 20px 0 10px; display: block;
+            letter-spacing: 2px; text-transform: uppercase;
+        }
+
+        /* Image Box Structure */
+        .contact-image-box {
+            width: 100%;
+            height: 180px;
+            background: var(--accent);
+            border-radius: 12px;
+            margin: 10px 0;
+            overflow: hidden;
+        }
+
+        .contact-image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Contact & Social Buttons */
+        .contact-item {
+            background: var(--white);
+            border: 1px solid var(--accent);
+            border-radius: 8px;
+            padding: 18px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--dark);
+            font-size: 0.85rem;
+            font-weight: 500;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .social-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="mobile-container">
+    <header>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="hotel.html" class="nav-link">Home</a></li>
+                <li><a href="bookings.html" class="nav-link">Bookings</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="contacts.html" class="nav-link active">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h2>Contacts</h2>
+
+        <span class="label">Reach Us</span>
+        <div class="contact-image-box">
+            <img src="entrance.jpg"alt="Our Location">
+        </div>
+
+        <a href="tel:+123456789" class="contact-item">
+            <strong>Contact No.</strong><br>
+            +1 (234) 567-890
+        </a>
+
+        <span class="label">Follow Us</span>
+        <div class="social-grid">
+            <a href="https://instagram.com" class="contact-item">Instagram</a>
+            <a href="https://facebook.com" class="contact-item">Facebook</a>
+            <a href="https://twitter.com" class="contact-item">Twitter</a>
+            <a href="social_media.html" class="contact-item">Other Links</a>
+        </div>
+        
+        <span class="label">Newsletter</span>
+        <div style="background: var(--white); padding: 20px; border-radius: 8px; border: 1px solid var(--accent); text-align: center;">
+            <p style="font-size: 0.75rem; margin-bottom: 10px;">Stay updated on our latest news.</p>
+            <input type="email" placeholder="Email Address" style="width: 100%; padding: 10px; border: 1px solid var(--accent); border-radius: 4px; margin-bottom: 10px;">
+            <button style="background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 4px; width: 100%; font-weight: bold; cursor: pointer;">Subscribe</button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
